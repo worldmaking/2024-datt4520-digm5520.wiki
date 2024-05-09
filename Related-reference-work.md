@@ -2,6 +2,12 @@ Some interesting mechanics from games etc.
 
 - [Sightline The Chair](https://www.youtube.com/watch?v=SUH7gWS96Hs) -- world changes when you look away
 
+**Unfinished Swan**
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qADXXnPy4hA?si=XWN7swhbMMZL8M4s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+What in particular: the mechanic is to throw paint in order to reveal the geometry of the world (but if you throw too much, it will become unseen again). 
+
 - [Unfinished Swan](https://www.youtube.com/watch?v=qADXXnPy4hA&list=PLEZiAg2bYC7m9O9MvnMEpkjGf_fugJ7UC) -- throw paint to discover the geometry
 - see also [White Mask Experiment](https://www.youtube.com/watch?v=G8jDOo2niA4)
 - Portal and [Antichamber](https://www.youtube.com/watch?v=8hvPvXl8iQA) -- non-Euclidean mazes
